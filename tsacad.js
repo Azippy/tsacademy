@@ -5,7 +5,7 @@
 // greetMe.addEventListener('click', function(){
 
 // const name = nameInput.value; 
-// if (name === "") {
+// if (!name) {
 
 //     message.textContent = 'Please type your name';
 //     message.style.color = 'red';
